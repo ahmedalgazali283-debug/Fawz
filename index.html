@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#070b16">
+<title>فوز ⚽ FAWZ — كرة القدم مباشر</title>
+<meta name="description" content="فوز: نتائج مباشرة، ترتيب، أخبار ودليل المشاهدة الرسمي لأقوى الدوريات العربية والعالمية.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Barlow+Condensed:wght@600;700&family=Inter:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="app-head">
+  <div class="head-row">
+    <div class="brand">
+      <span class="logo">ف</span>
+      <div>فوز<small>FAWZ · كرة القدم</small></div>
+    </div>
+    <span class="head-sp"></span>
+    <span class="offline-dot" id="offline">⚡ وضع عدم الاتصال</span>
+    <span class="pill">v3.0</span>
+  </div>
+  <nav class="tabs">
+    <span class="tab active" data-r="home" onclick="location.hash='#/home'">الرئيسية</span>
+    <span class="tab" data-r="matches" onclick="location.hash='#/matches'">المباريات</span>
+    <span class="tab" data-r="leagues" onclick="location.hash='#/leagues'">الدوريات</span>
+    <span class="tab" data-r="watch" onclick="location.hash='#/watch'">أين أشاهد</span>
+    <span class="tab" data-r="news" onclick="location.hash='#/news'">الأخبار</span>
+  </nav>
+</header>
+
+<main id="app">
+  <div class="load"><div class="spin"></div>جارٍ تحميل البيانات…</div>
+</main>
+
+<nav class="nav">
+  <a data-r="home" href="#/home"><span class="i">🏠</span>الرئيسية</a>
+  <a data-r="matches" href="#/matches"><span class="i">⚽</span>المباريات</a>
+  <a data-r="watch" href="#/watch"><span class="i">📺</span>أين أشاهد</a>
+  <a data-r="leagues" href="#/leagues"><span class="i">🏆</span>الدوريات</a>
+  <a data-r="news" href="#/news"><span class="i">📰</span>الأخبار</a>
+</nav>
+
+<script src="data/broadcasters.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

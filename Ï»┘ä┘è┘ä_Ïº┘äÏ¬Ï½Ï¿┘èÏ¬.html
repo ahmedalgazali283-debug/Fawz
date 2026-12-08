@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل تثبيت فوز على الهاتف</title>
+<style>
+  body{font-family:"Tajawal","Segoe UI",system-ui,sans-serif;background:#070b16;color:#eef3ff;
+    direction:rtl;margin:0;padding:22px 16px 60px;line-height:1.8;max-width:760px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 4px}
+  .sub{color:#93a3c4;margin:0 0 18px;font-size:14px}
+  .rec{background:#19c37d14;border:1px solid #0f9e64;border-radius:14px;padding:14px 16px;margin:14px 0}
+  .rec b{color:#19c37d}
+  h2{font-size:18px;margin:26px 0 8px;display:flex;align-items:center;gap:9px}
+  h2 .n{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#19c37d,#0f9e64);
+    color:#042014;display:grid;place-items:center;font-weight:900;font-size:15px}
+  .card{background:#111a2e;border:1px solid #1f2d49;border-radius:14px;padding:14px 16px;margin:10px 0}
+  ol{margin:6px 0;padding-inline-start:22px}
+  li{margin:7px 0}
+  code{background:#0c1324;border:1px solid #2a3c60;border-radius:7px;padding:2px 7px;color:#f5c451;font-size:13px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-inline-start:8px}
+  .easy{background:#19c37d1f;color:#19c37d;border:1px solid #0f9e64}
+  .mid{background:#f5c4511f;color:#f5c451;border:1px solid #e0a93a}
+  .note{color:#93a3c4;font-size:13px;margin-top:8px}
+  a{color:#4d8dff}
+  .divider{height:1px;background:#1f2d49;margin:22px 0}
+  .legal{background:#f5c4510f;border:1px solid #e0a93a55;border-radius:12px;padding:12px 15px;font-size:13px;color:#f3e4bf}
+</style>
+</head>
+<body>
+<h1>⚽ دليل تثبيت تطبيق «فوز» على الهاتف</h1>
+<p class="sub">ثلاث طرق مرتبة من الأسهل. كلها تنتهي بأيقونة التطبيق على شاشة هاتفك.</p>
+
+<div class="rec">🏆 <b>الأنسب لك:</b> الطريقة 1 (PWABuilder) — تعطيك <b>ملف APK حقيقياً</b> تثبّته كأي تطبيق،
+دون أي برمجة ودون كمبيوتر تقريباً.</div>
+
+<h2><span class="n">1</span> الحصول على ملف APK عبر PWABuilder <span class="tag easy">الأسهل</span></h2>
+<div class="card">
+  <ol>
+    <li>ارفع مجلد التطبيق على استضافة مجانية لتحصل على رابط HTTPS (انظر «خطوة الرفع» بالأسفل).</li>
+    <li>افتح موقع <a href="https://www.pwabuilder.com">pwabuilder.com</a>.</li>
+    <li>الصق رابط تطبيقك واضغط <code>Start</code>.</li>
+    <li>اختر <code>Android</code> ← <code>Generate Package</code>.</li>
+    <li>نزّل الحزمة — بداخلها ملف <code>.apk</code> للتثبيت التجريبي و<code>.aab</code> لمتجر Google Play.</li>
+    <li>انقل ملف <code>.apk</code> إلى الهاتف وثبّته (فعّل «تثبيت من مصادر غير معروفة» إن طُلب).</li>
+  </ol>
+  <p class="note">هذه هي الطريقة الاحترافية لنشر التطبيق لاحقاً على Google Play.</p>
+</div>
+
+<h2><span class="n">2</span> التثبيت المباشر كتطبيق (PWA) <span class="tag easy">بدون كمبيوتر</span></h2>
+<div class="card">
+  <ol>
+    <li>ارفع التطبيق على استضافة مجانية (خطوة الرفع بالأسفل) للحصول على رابط.</li>
+    <li>افتح الرابط في متصفح <b>Chrome</b> على الهاتف.</li>
+    <li>اضغط زر القائمة (⋮) أعلى اليمين ← <b>«تثبيت التطبيق»</b> أو <b>«إضافة إلى الشاشة الرئيسية»</b>.</li>
+    <li>تظهر أيقونة «فوز» على شاشتك، ويعمل <b>بدون إنترنت</b> بعد أول فتح.</li>
+  </ol>
+  <p class="note">على آيفون: Safari ← زر المشاركة ⬆️ ← «إضافة إلى الشاشة الرئيسية».</p>
+</div>
+
+<h2><span class="n">3</span> تجربة سريعة عبر الكمبيوتر <span class="tag mid">للتجربة فقط</span></h2>
+<div class="card">
+  <ol>
+    <li>على الكمبيوتر داخل مجلد <code>fawz</code> شغّل: <code>python3 -m http.server 8080</code></li>
+    <li>تأكد أن الهاتف والكمبيوتر على نفس شبكة الـ WiFi.</li>
+    <li>افتح على الهاتف: <code>http://عنوان-الكمبيوتر:8080</code> ثم ثبّت كما في الطريقة 2.</li>
+  </ol>
+  <p class="note">هذه للتجربة المحلية، لا تصلح للنشر الدائم.</p>
+</div>
+
+<div class="divider"></div>
+
+<h2>🚀 خطوة الرفع المجاني (دقيقتان)</h2>
+<div class="card">
+  <b>الأسهل — Netlify Drop:</b>
+  <ol>
+    <li>افتح <a href="https://app.netlify.com/drop">app.netlify.com/drop</a>.</li>
+    <li>اسحب مجلد <code>fawz</code> كاملاً وأفلته في الصفحة.</li>
+    <li>خلال ثوانٍ تحصل على رابط مثل <code>https://fawz-xxxx.netlify.app</code> — هذا رابط تطبيقك.</li>
+  </ol>
+  <p class="note">بدائل مجانية أخرى: GitHub Pages أو Vercel أو Cloudflare Pages.</p>
+</div>
+
+<div class="legal">
+  🛡️ <b>ملاحظة الحقوق:</b> التطبيق يعرض منصات بث رسمية فقط. لم تُضَف روابط بث غير قانونية
+  حفاظاً على قبول التطبيق في المتاجر وحمايته قانونياً.
+</div>
+</body>
+</html>
